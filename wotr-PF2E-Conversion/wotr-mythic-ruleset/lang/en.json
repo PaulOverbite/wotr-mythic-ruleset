@@ -1,0 +1,10 @@
+{
+  "WOTR": {
+    "MythicRuleset": {
+      "BootstrapComplete": "WotR Mythic Ruleset: bootstrap complete.",
+      "GrantCalling": "Grant Mythic Calling",
+      "TierAdvancement": "Mythic Tier Advancement",
+      "SessionStart": "Session Start — Reset Mythic Points"
+    }
+  }
+}

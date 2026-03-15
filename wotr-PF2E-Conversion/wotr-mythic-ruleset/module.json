@@ -1,0 +1,70 @@
+{
+  "id": "wotr-mythic-ruleset",
+  "title": "WotR – Mythic Ruleset",
+  "description": "Shared mythic rules, Callings, feats, macros, and journals for the Wrath of the Righteous PF2e conversion.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "PaulOverbite",
+      "url": "https://github.com/PaulOverbite"
+    }
+  ],
+  "url": "https://github.com/PaulOverbite/wotr-PF2E-Conversion",
+  "manifest": "https://raw.githubusercontent.com/PaulOverbite/wotr-PF2E-Conversion/main/wotr-mythic-ruleset/module.json",
+  "download": "https://github.com/PaulOverbite/wotr-PF2E-Conversion/releases/latest/download/wotr-mythic-ruleset.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.11.1",
+          "verified": "7.11.1"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/init.js"],
+  "packs": [
+    {
+      "name": "wotr-mythic-feats",
+      "label": "WotR Mythic Feats",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-mythic-items",
+      "label": "WotR Mythic Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-mythic-journals",
+      "label": "WotR Mythic Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-mythic-macros",
+      "label": "WotR Mythic Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "pf2e"
+    }
+  ],
+  "packFolders": [],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}
